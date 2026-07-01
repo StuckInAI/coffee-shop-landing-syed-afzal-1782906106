@@ -1,17 +1,11 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Home from '@/pages/Home';
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route
-          path="/"
-          element={
-            <div className="flex min-h-screen items-center justify-center">
-              <p className="text-espresso text-xl">Coffee shop landing page — coming up.</p>
-            </div>
-          }
-        />
+        <Route path="/" element={<Home />} />
       </Routes>
     </BrowserRouter>
   );

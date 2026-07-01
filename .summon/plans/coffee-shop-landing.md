@@ -1,5 +1,5 @@
 ---
-status: pending
+status: implemented
 title: Coffee Shop Landing Page
 ---
 
